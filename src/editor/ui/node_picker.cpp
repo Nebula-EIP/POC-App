@@ -37,8 +37,8 @@ constexpr float kChevronSize = 8.0F;
 constexpr float kMarkerWidth = 3.0F;
 constexpr float kMarkerHeight = 14.0F;
 constexpr float kMarkerGap = 8.0F;
-constexpr const char *kPlaceholder = "Rechercher...";
-constexpr const char *kNoResult = "Aucun node";
+constexpr const char *kPlaceholderKey = "picker.search";
+constexpr const char *kNoResultKey = "picker.no_result";
 constexpr char kCategorySeparator = '/';
 constexpr int kFirstPrintable = 32;
 constexpr int kLastPrintable = 126;
@@ -221,7 +221,7 @@ void NodePicker::RebuildRows() {
         }
     }
     if (rows_.empty()) {
-        rows_.push_back({RowKind::kEmpty, kNoResult, 0, 0, {}});
+        rows_.push_back({RowKind::kEmpty, i18n::Tr(kNoResultKey), 0, 0, {}});
     }
 
     selected_.reset();
@@ -265,6 +265,7 @@ void NodePicker::OpenForConnection(std::vector<NodePickerEntry> entries,
 
 void NodePicker::OpenAt(utils::WrappedVector2 position, float screen_width,
                         float screen_height) {
+    width_ = ComputeWidth();
     on_pick_ = nullptr;
     on_pick_entry_ = nullptr;
     query_.clear();
@@ -316,7 +317,8 @@ float NodePicker::TextX(std::size_t depth) const {
 
 float NodePicker::ComputeWidth() const {
     float width = std::max(style_.min_dropdown_width_,
-                           measurer_(kPlaceholder, style_.font_size_) +
+                           measurer_(i18n::Tr(kPlaceholderKey),
+                           style_.font_size_) +
                                2.0F * (style_.item_padding_ + kSearchMargin));
     // Every folder and node at its deepest position, all folders open.
     const auto kVisit = [&](const auto &self, std::size_t folder,
@@ -636,7 +638,7 @@ void NodePicker::Draw() const {
     const float kTextY = kSearch.y_ + (kSearch.height_ - kFont) / 2.0F;
     const float kTextX = kSearch.x_ + style_.item_padding_ / 2.0F;
     if (query_.empty()) {
-        utils::DrawTextExWrapped(kPlaceholder, kTextX, kTextY,
+        utils::DrawTextExWrapped(i18n::Tr(kPlaceholderKey).c_str(), kTextX, kTextY,
                                  style_.font_size_, kSpacing,
                                  colors.placeholder_);
     } else {

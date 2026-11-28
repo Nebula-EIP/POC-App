@@ -22,6 +22,7 @@
 
 #include "modules/loader.hpp"
 #include "node_catalog/node_catalog.hpp"
+#include "i18n/translator.hpp"
 
 namespace {
 
@@ -582,7 +583,8 @@ TEST_F(NodePickerConnectionTest, SearchDoesNotMatchTheTypeInTheLabel) {
 
     picker_.Update(Type("int"));
     // Every label holds "(int)", but only node and pin names are searched.
-    EXPECT_EQ(Labels(), (std::vector<std::string>{"Aucun node"}));
+    EXPECT_EQ(Labels(),
+              (std::vector<std::string>{i18n::Tr("picker.no_result")}));
 }
 
 TEST_F(NodePickerConnectionTest, SearchPutsPrefixMatchesFirst) {
@@ -612,7 +614,8 @@ TEST_F(NodePickerConnectionTest, PickGivesTheEntryWithItsPin) {
 TEST_F(NodePickerConnectionTest, NoCompatibleNodeShowsAucunNode) {
     OpenForConnection({});
 
-    EXPECT_EQ(Labels(), (std::vector<std::string>{"Aucun node"}));
+    EXPECT_EQ(Labels(), (std::vector<std::string>{
+        i18n::Tr("picker.no_result")}));
     EXPECT_EQ(picker_.Rows().front().kind_, RowKind::kEmpty);
     picker_.Update(Key(&NodePickerInput::enter_pressed_));
     picker_.Update(Click(Center(*picker_.RowRect(0))));

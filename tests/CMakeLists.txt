@@ -13,6 +13,7 @@ list(FILTER TEST_SOURCES EXCLUDE REGEX "/core/modules/fixtures/")
 # Create test executable
 if(TEST_SOURCES)
     add_executable(unit_tests ${TEST_SOURCES}
+        editor/test_locale.cpp 
         editor/component_adapter_test.cpp
         editor/connection_request_test.cpp
         editor/configuration_test.cpp
@@ -54,11 +55,17 @@ if(TEST_SOURCES)
         gtest
         gtest_main
         gmock
+        i18n
         neb_graph
         core_capabilities
         core_modules
         neb_render
         core_node_catalog
+    )
+
+    # For tests that want the real translations:
+    target_compile_definitions(unit_tests PRIVATE
+        NEBULA_LOCALES_DIR="${CMAKE_SOURCE_DIR}/locales"
     )
 
     # The loader tests open real shared libraries, so they need their absolute

@@ -1,3 +1,7 @@
+add_library(i18n STATIC i18n/translator.cpp)
+target_include_directories(i18n PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
+target_link_libraries(i18n PRIVATE project_warnings)
+
 add_executable(Nebula
     main.cpp
     application.cpp
@@ -23,6 +27,7 @@ target_include_directories(Nebula PRIVATE
 )
 
 target_link_libraries(Nebula PRIVATE
+    i18n
     neb_graph
     core_modules
     core_node_catalog
@@ -32,4 +37,10 @@ target_link_libraries(Nebula PRIVATE
     neb_render
     nlohmann_json::nlohmann_json
     portable_file_dialogs
+)
+
+add_custom_command(TARGET Nebula POST_BUILD
+    COMMAND ${CMAKE_COMMAND} -E copy_directory
+            ${CMAKE_SOURCE_DIR}/locales
+            $<TARGET_FILE_DIR:Nebula>/locales
 )

@@ -19,9 +19,11 @@
 #include <unordered_map>
 #include <utility>
 #include <vector>
+#include <string_view>
 
 #include "core/graph/datatypes.hpp"
 #include "core/modules/capabilities/renderer_capability.hpp"
+#include "i18n/translator.hpp"
 #include "utils/raylib_wrapper.hpp"
 
 namespace editor::ui {

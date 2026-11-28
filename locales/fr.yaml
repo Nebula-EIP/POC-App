@@ -1,0 +1,73 @@
+meta:
+  name: Français
+loading:
+  module: "Chargement du module..."
+menu:
+  file: Fichier
+  edit: Édition
+  view: Affichage
+  node: Nœud
+  language: Langue
+action:
+  file_new: Nouveau
+  file_open: Ouvrir...
+  file_save: Enregistrer
+  file_save_as: Enregistrer sous...
+  app_quit: Quitter
+  view_recenter: Recentrer
+  view_reset_zoom: Zoom 100 %
+  node_add: Ajouter un nœud
+  graph_validate: Vérifier le graphe
+  edit_cut: "Couper (Ctrl+X)"
+  edit_copy: "Copier (Ctrl+C)"
+  edit_paste: "Coller (Ctrl+V)"
+  edit_duplicate: "Dupliquer (Ctrl+D)"
+  edit_delete: "Supprimer (Suppr)"
+picker:
+  search: "Rechercher..."
+  no_result: "Aucun nœud"
+field:
+  bool_true: "vrai"
+  bool_false: "faux"
+  invalid: "<invalide>"
+  enter_number: "Entrez un nombre."
+  not_a_number: "« {} » n'est pas un nombre."
+  must_be_integer: "La valeur doit être un nombre entier."
+  out_of_range: "La valeur doit être comprise entre {} et {}."
+  edit_cancelled: "Modification annulée : {}"
+error:
+  node_unavailable: "Nœud indisponible : son module n'est plus chargé."
+  create_node: "Impossible de créer {} : {}"
+  open_failed: "Échec de l'ouverture : {}"
+  open_unknown_node: "Échec de l'ouverture : le nœud {} ('{}') n'est fourni par aucun module chargé."
+  save_failed: "Échec de l'enregistrement : {}"
+  no_validation: "Aucune capacité de validation du graphe n'est disponible."
+  link_selected: " (sélectionnée : Suppr)"
+  first_link_selected: " (la première est sélectionnée : Suppr)"
+  connections_skipped: "{} connexion(s) n'ont pas pu être restaurée(s)."
+info:
+  graph_valid: "Vérification réussie : aucune erreur détectée."
+module:
+  fallback: "Module {}"
+c:
+  field:
+    name: "Nom"
+    value: "Valeur"
+    type: "Type"
+    operator: "Opérateur"
+    condition: "Condition"
+  invalid_property:
+    text: "Propriété {} absente ou invalide (texte attendu)"
+    number: "Propriété {} absente ou invalide (nombre attendu)"
+    bool: "Propriété {} absente ou invalide (booléen attendu)"
+  name:
+    empty: "Le nom ne peut pas être vide."
+    non_ascii: "Le nom ne peut contenir que des lettres sans accent, des chiffres et _."
+    forbidden_char: "Caractère « {} » interdit : utilisez des lettres, des chiffres et _."
+    starts_with_digit: "Le nom ne peut pas commencer par un chiffre."
+    reserved: "« {} » est un mot réservé du C++."
+  char:
+    length: "Un char contient exactement un caractère."
+    ascii: "Un char ne peut contenir qu'un caractère ASCII imprimable."
+  string:
+    control: "Le texte contient un caractère de contrôle."

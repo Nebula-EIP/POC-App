@@ -23,6 +23,7 @@ target_link_libraries(neb_render
         raylib
         utils
         neb_graph
+        i18n
     PRIVATE
         project_warnings
 )

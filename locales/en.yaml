@@ -1,0 +1,73 @@
+meta:
+  name: English
+loading:
+  module: "Loading module..."
+menu:
+  file: File
+  edit: Edit
+  view: View
+  node: Node
+  language: Language
+action:
+  file_new: New
+  file_open: Open...
+  file_save: Save
+  file_save_as: Save as...
+  app_quit: Quit
+  view_recenter: Recenter
+  view_reset_zoom: Zoom 100 %
+  node_add: Add Node
+  graph_validate: Check Graph
+  edit_cut: "Cut (Ctrl+X)"
+  edit_copy: "Copy (Ctrl+C)"
+  edit_paste: "Paste (Ctrl+V)"
+  edit_duplicate: "Duplicate (Ctrl+D)"
+  edit_delete: "Delete (Del)"
+picker:
+  search: "Search..."
+  no_result: "No node"
+field:
+  bool_true: "true"
+  bool_false: "false"
+  invalid: "<invalid>"
+  enter_number: "Enter a number."
+  not_a_number: "\"{}\" is not a number."
+  must_be_integer: "The value must be an integer."
+  out_of_range: "The value must be between {} and {}."
+  edit_cancelled: "Change cancelled: {}"
+error:
+  node_unavailable: "Node unavailable: its module is no longer loaded."
+  create_node: "Cannot create {}: {}"
+  open_failed: "Open failed: {}"
+  open_unknown_node: "Open failed: node {} ('{}') is not provided by the loaded modules."
+  save_failed: "Save failed: {}"
+  no_validation: "No graph validation capability is available."
+  link_selected: " (selected: Del)"
+  first_link_selected: " (the first one is selected: Del)"
+  connections_skipped: "{} connection(s) could not be restored."
+info:
+  graph_valid: "Graph check passed: no errors detected."
+module:
+  fallback: "Module {}"
+c:
+  field:
+    name: "Name"
+    value: "Value"
+    type: "Type"
+    operator: "Operator"
+    condition: "Condition"
+  invalid_property:
+    text: "Property {} missing or invalid (text expected)"
+    number: "Property {} missing or invalid (number expected)"
+    bool: "Property {} missing or invalid (boolean expected)"
+  name:
+    empty: "The name cannot be empty."
+    non_ascii: "The name can only contain unaccented letters, digits and _."
+    forbidden_char: "Character \"{}\" is not allowed: use letters, digits and _."
+    starts_with_digit: "The name cannot start with a digit."
+    reserved: "\"{}\" is a reserved C++ word."
+  char:
+    length: "A char holds exactly one character."
+    ascii: "A char can only hold a printable ASCII character."
+  string:
+    control: "The text contains a control character."

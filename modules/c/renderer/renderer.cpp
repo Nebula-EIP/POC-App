@@ -142,11 +142,11 @@ const T *Read(const PropertyMap &properties, core::PropertyId id) {
 }
 
 core::capa::InfoBubble InvalidProperty(core::PropertyId id,
-                                       const char *expected) {
+                                       const char *kind) {
     core::capa::InfoBubble message;
     message.id_ = 99;
-    message.text_ = "Propriété " + std::to_string(id) +
-                    " absente ou invalide (" + expected + " attendu)";
+    message.text_ = std::string("c.invalid_property.") + kind + "|" +
+                    std::to_string(id);
     return message;
 }
 
@@ -179,7 +179,7 @@ core::capa::Select TypeSelect(
     std::function<void(const std::string &)> on_type) {
     core::capa::Select select;
     select.id_ = 10;
-    select.label_ = "Type";
+    select.label_ = "c.field.type";
     for (const auto kType : c_module::renderer::kValueTypes) {
         select.options_.emplace_back(kType);
     }
@@ -197,7 +197,7 @@ core::capa::TextField NameField(core::NodeId node_id, const std::string &name,
                                 const PropertyUpdate &update) {
     core::capa::TextField field;
     field.id_ = 2;
-    field.label_ = "Nom";
+    field.label_ = "c.field.name";
     field.value_ = name;
     field.validate_ = c_module::renderer::ValidateIdentifier;
     field.on_change_ = [node_id, update](const std::string &value) {
@@ -238,7 +238,7 @@ ComponentList Literal(core::NodeId node_id, core::NodeType,
         } else {
             core::capa::NumberField field;
             field.id_ = 2;
-            field.label_ = "Valeur";
+            field.label_ = "c.field.value";
             field.value_ = *kNumber;
             field.is_integer_ = kType == "int";
             field.min_ = field.is_integer_ ? kIntMin : -kFloatLimit;
@@ -257,7 +257,7 @@ ComponentList Literal(core::NodeId node_id, core::NodeType,
         } else {
             core::capa::Checkbox checkbox;
             checkbox.id_ = 2;
-            checkbox.label_ = "Valeur";
+            checkbox.label_ = "c.field.value";
             checkbox.value_ = *kFlag;
             checkbox.on_change_ = [node_id, update](bool changed) {
                 Set(node_id, c_properties::kValue, changed, update);
@@ -315,7 +315,7 @@ ComponentList BinaryExpression(core::NodeId node_id, core::NodeType,
     }
     core::capa::Select select;
     select.id_ = 2;
-    select.label_ = "Opérateur";
+    select.label_ = "c.field.operator";
     for (const auto kOperator : c_module::renderer::kOperators) {
         select.options_.emplace_back(kOperator);
     }
@@ -347,7 +347,7 @@ ComponentList Conditional(core::NodeId node_id, core::NodeType,
     }
     core::capa::Checkbox checkbox;
     checkbox.id_ = 2;
-    checkbox.label_ = "Condition";
+    checkbox.label_ = "c.field.condition";
     checkbox.value_ = *kCondition;
     checkbox.on_change_ = [node_id, update](bool changed) {
         Set(node_id, c_properties::kCondition, changed, update);
@@ -470,47 +470,35 @@ std::string ValueType(const core::PropertyMap &properties) {
 }
 
 std::string ValidateIdentifier(const std::string &name) {
-    if (name.empty()) {
-        return "Le nom ne peut pas être vide.";
-    }
+    if (name.empty()) return "c.name.empty";
     for (const char kCharacter : name) {
         const auto kByte = static_cast<unsigned char>(kCharacter);
-        if (kByte >= 0x80) {
-            return "Le nom ne peut contenir que des lettres sans accent, des "
-                   "chiffres et _.";
-        }
+        if (kByte >= 0x80) return "c.name.non_ascii";
         if (!std::isalnum(kByte) && kCharacter != '_') {
-            return std::string{"Caractère « "} + kCharacter +
-                   " » interdit : utilisez des lettres, des chiffres et _.";
+            return std::string("c.name.forbidden_char|") + kCharacter;
         }
     }
     if (std::isdigit(static_cast<unsigned char>(name.front()))) {
-        return "Le nom ne peut pas commencer par un chiffre.";
+        return "c.name.starts_with_digit";
     }
     if (std::find(kReservedWords.begin(), kReservedWords.end(), name) !=
         kReservedWords.end()) {
-        return "« " + name + " » est un mot réservé du C++.";
+        return "c.name.reserved|" + name;
     }
     return {};
 }
 
 std::string ValidateCharacter(const std::string &text) {
-    if (text.size() != 1) {
-        return "Un char contient exactement un caractère.";
-    }
+    if (text.size() != 1) return "c.char.length";
     const auto kByte = static_cast<unsigned char>(text[0]);
-    if (kByte >= 0x80 || !std::isprint(kByte)) {
-        return "Un char ne peut contenir qu'un caractère ASCII imprimable.";
-    }
+    if (kByte >= 0x80 || !std::isprint(kByte)) return "c.char.ascii";
     return {};
 }
 
 std::string ValidateString(const std::string &text) {
     for (const char kCharacter : text) {
         const auto kByte = static_cast<unsigned char>(kCharacter);
-        if (kByte < 0x80 && !std::isprint(kByte)) {
-            return "Le texte contient un caractère de contrôle.";
-        }
+        if (kByte < 0x80 && !std::isprint(kByte)) return "c.string.control";
     }
     return {};
 }

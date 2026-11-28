@@ -337,4 +337,12 @@ void TopBar::Draw() const {
     }
 }
 
+void TopBar::Clear() {
+    menus_.clear();
+    open_menu_.reset();
+    hovered_title_.reset();
+    hovered_item_.reset();
+    pointer_owned_ = false;
+}
+
 }  // namespace editor::ui

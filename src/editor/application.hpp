@@ -37,6 +37,7 @@
 #include "ui/node_picker.hpp"
 #include "ui/notification_stack.hpp"
 #include "ui/top_bar.hpp"
+#include "i18n/translator.hpp"
 #include "utils/raylib_wrapper.hpp"
 
 namespace editor {
@@ -86,7 +87,7 @@ class Application {
     /**
      * @brief Registers the menus and actions used by the editor.
      */
-    void BuildMenus();
+    //void BuildMenus();
 
     /**
      * @brief Centers the camera on the nodes currently displayed.
@@ -303,6 +304,16 @@ class Application {
      */
     void ClearGraph();
 
+    /**
+     * @brief Registers the actions used by the editor.
+     */
+    void RegisterActions();
+    
+    /**
+     * @brief Build the top bar.
+     */
+    void BuildTopBar();
+
     std::filesystem::path module_folder_;
     bool should_quit_ = false;
     utils::WrappedVector2 cursor_position_{0.0F, 0.0F};
@@ -339,6 +350,8 @@ class Application {
     std::filesystem::path project_path_;
     project::NebulaMetadata project_metadata_;
     std::string saved_snapshot_;
+
+    std::string pending_language_;
 };
 
 }  // namespace editor
