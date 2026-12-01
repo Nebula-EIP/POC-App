@@ -9,6 +9,7 @@ var hierarchy =
     [ "palette::Palette::Canvas", "structpalette_1_1Palette_1_1Canvas.html", null ],
     [ "editor::ui::CanvasInput", "structeditor_1_1ui_1_1CanvasInput.html", null ],
     [ "palette::Palette::Chasm", "structpalette_1_1Palette_1_1Chasm.html", null ],
+    [ "editor::ui::ComponentAdapter::Clipboard", "structeditor_1_1ui_1_1ComponentAdapter_1_1Clipboard.html", null ],
     [ "editor::ui::ComponentAdapter", "classeditor_1_1ui_1_1ComponentAdapter.html", null ],
     [ "core::capa::ComponentBase", "structcore_1_1capa_1_1ComponentBase.html", [
       [ "core::capa::Button", "structcore_1_1capa_1_1Button.html", null ],
@@ -53,12 +54,14 @@ var hierarchy =
       ] ],
       [ "core::capa::ITypeListCapability", "classcore_1_1capa_1_1ITypeListCapability.html", [
         [ "core::capa::TypeListCapability", "classcore_1_1capa_1_1TypeListCapability.html", null ]
-      ] ]
+      ] ],
+      [ "core::capa::IValidationCapability", "classcore_1_1capa_1_1IValidationCapability.html", null ]
     ] ],
     [ "utils::IdManager&lt; IdType &gt;", "classutils_1_1IdManager.html", null ],
     [ "core::IModule", "classcore_1_1IModule.html", null ],
     [ "core::capa::ImportError", "structcore_1_1capa_1_1ImportError.html", null ],
     [ "core::capa::ImportRequest", "structcore_1_1capa_1_1ImportRequest.html", null ],
+    [ "core::capa::InvolvedPin", "structcore_1_1capa_1_1InvolvedPin.html", null ],
     [ "palette::Palette::Link", "structpalette_1_1Palette_1_1Link.html", null ],
     [ "editor::ui::LinkDrop", "structeditor_1_1ui_1_1LinkDrop.html", null ],
     [ "utils::Logger", "classutils_1_1Logger.html", null ],
@@ -142,6 +145,8 @@ var hierarchy =
     [ "palette::Palette::Type", "structpalette_1_1Palette_1_1Type.html", null ],
     [ "core::capa::ITypeListCapability::TypeDefinition", "structcore_1_1capa_1_1ITypeListCapability_1_1TypeDefinition.html", null ],
     [ "core::capa::TypeDescriptor", "structcore_1_1capa_1_1TypeDescriptor.html", null ],
+    [ "core::capa::ValidationError", "structcore_1_1capa_1_1ValidationError.html", null ],
+    [ "core::capa::ValidationResult", "structcore_1_1capa_1_1ValidationResult.html", null ],
     [ "core::IModule::Version", "structcore_1_1IModule_1_1Version.html", null ],
     [ "utils::WrappedCircle", "structutils_1_1WrappedCircle.html", null ],
     [ "utils::WrappedColor", "structutils_1_1WrappedColor.html", null ],
