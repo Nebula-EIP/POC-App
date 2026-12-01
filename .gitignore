@@ -33,8 +33,6 @@ __pycache__/
 .nebula/
 code-generated/
 config.yaml
-# Deprecated, replaced by config.yaml
-config.json
 
 # Documentation build artifacts
 docs/static/api/
