@@ -32,7 +32,7 @@ __pycache__/
 # Nebula specific
 .nebula/
 code-generated/
-config.json
+config.yaml
 
 # Documentation build artifacts
 docs/static/api/
