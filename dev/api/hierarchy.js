@@ -131,7 +131,8 @@ var hierarchy =
           [ "core::NodeAlreadyExistsException", "classcore_1_1NodeAlreadyExistsException.html", null ],
           [ "core::NodeNotFoundException", "classcore_1_1NodeNotFoundException.html", null ],
           [ "core::NodeTypeException", "classcore_1_1NodeTypeException.html", null ]
-        ] ]
+        ] ],
+        [ "editor::ConfigurationException", "classeditor_1_1ConfigurationException.html", null ]
       ] ],
       [ "editor::project::NebulaFileError", "classeditor_1_1project_1_1NebulaFileError.html", null ]
     ] ],

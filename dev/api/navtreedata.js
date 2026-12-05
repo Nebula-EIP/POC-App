@@ -51,8 +51,8 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "action_8cpp.html",
-"classeditor_1_1ui_1_1NodeView.html#a07f9a61e910842cd453478f50f59dfdf",
-"structcore_1_1capa_1_1ExportContext.html#a2759765e6b14556b1421f6d3046f4033"
+"classeditor_1_1ui_1_1NodeView.html#a011f6755dc8e2ace1cc84e59c9ef86b1",
+"structcore_1_1capa_1_1ExportContext.html#a0f3980a96e94c508fe3612796299cc72"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

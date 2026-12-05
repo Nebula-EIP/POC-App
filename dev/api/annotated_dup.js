@@ -119,7 +119,8 @@ var annotated_dup =
         [ "TopBar", "classeditor_1_1ui_1_1TopBar.html", "classeditor_1_1ui_1_1TopBar" ]
       ] ],
       [ "Application", "classeditor_1_1Application.html", "classeditor_1_1Application" ],
-      [ "Configuration", "structeditor_1_1Configuration.html", null ]
+      [ "ConfigurationException", "classeditor_1_1ConfigurationException.html", null ],
+      [ "Configuration", "structeditor_1_1Configuration.html", "structeditor_1_1Configuration" ]
     ] ],
     [ "palette", null, [
       [ "Palette", "structpalette_1_1Palette.html", "structpalette_1_1Palette" ]

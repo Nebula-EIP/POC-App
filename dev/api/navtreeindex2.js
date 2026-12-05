@@ -1,5 +1,6 @@
 var NAVTREEINDEX2 =
 {
+"structcore_1_1capa_1_1ExportContext.html#a0f3980a96e94c508fe3612796299cc72":[0,0,0,0,3,2],
 "structcore_1_1capa_1_1ExportContext.html#a2759765e6b14556b1421f6d3046f4033":[0,0,0,0,3,0],
 "structcore_1_1capa_1_1ExportContext.html#afc8727ed84832cc3c042aed3cec9171d":[0,0,0,0,3,1],
 "structcore_1_1capa_1_1ExportError.html":[0,0,0,0,2],
@@ -69,7 +70,8 @@ var NAVTREEINDEX2 =
 "structcore_1_1capa_1_1ValidationError.html#ac0dde02ca17a2545d84ebb4764f885fdaeae8fa8754d12ed1c0e3c7c06c6c7f3a":[0,0,0,0,29,0,5],
 "structcore_1_1capa_1_1ValidationError.html#ac0dde02ca17a2545d84ebb4764f885fdaeca3fd42c52d7223b4ad6ebedd6a9fac":[0,0,0,0,29,0,0],
 "structcore_1_1capa_1_1ValidationResult.html":[0,0,0,0,30],
-"structeditor_1_1Configuration.html":[0,0,1,4],
+"structeditor_1_1Configuration.html":[0,0,1,5],
+"structeditor_1_1Configuration.html#aeb1f88c84574085d813bbe969dffcca3":[0,0,1,5,0],
 "structeditor_1_1actions_1_1Action.html":[0,0,1,0,1],
 "structeditor_1_1actions_1_1Shortcut.html":[0,0,1,0,0],
 "structeditor_1_1project_1_1NebulaConnection.html":[0,0,1,1,4],

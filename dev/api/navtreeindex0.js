@@ -179,6 +179,7 @@ var NAVTREEINDEX0 =
 "classeditor_1_1Application.html#a0b00ba01b8367fa36d8359876159b48f":[0,0,1,3,0],
 "classeditor_1_1Application.html#a201233bacc2de3615fc4d17c1cbd9bf7":[0,0,1,3,2],
 "classeditor_1_1Application.html#a2bb417ea08ce03a2bda5c1247056fe85":[0,0,1,3,1],
+"classeditor_1_1ConfigurationException.html":[0,0,1,4],
 "classeditor_1_1actions_1_1ActionManager.html":[0,0,1,0,2],
 "classeditor_1_1actions_1_1ActionManager.html#a0f9a8a826d17807c2fdc751f9cc91cc8":[0,0,1,0,2,3],
 "classeditor_1_1actions_1_1ActionManager.html#a9a9b303b896efe9ea6c047dfacc310d2":[0,0,1,0,2,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX0 =
 "classeditor_1_1ui_1_1NodePicker.html#ac24f7e86f76b994215202882abe2d227":[0,0,1,2,16,1],
 "classeditor_1_1ui_1_1NodePicker.html#ac5c57ae6384d56bf2f586c7d851e3e2f":[0,0,1,2,16,15],
 "classeditor_1_1ui_1_1NodePicker.html#afd5ff98e22dbaf56dfdb0574dec176c1":[0,0,1,2,16,5],
-"classeditor_1_1ui_1_1NodeView.html":[0,0,1,2,19],
-"classeditor_1_1ui_1_1NodeView.html#a011f6755dc8e2ace1cc84e59c9ef86b1":[0,0,1,2,19,16]
+"classeditor_1_1ui_1_1NodeView.html":[0,0,1,2,19]
 };

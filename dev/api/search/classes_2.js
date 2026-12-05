@@ -10,10 +10,11 @@ var searchData=
   ['componentbase_7',['ComponentBase',['../structcore_1_1capa_1_1ComponentBase.html',1,'core::capa']]],
   ['componentinput_8',['ComponentInput',['../structeditor_1_1ui_1_1ComponentInput.html',1,'editor::ui']]],
   ['configuration_9',['Configuration',['../structeditor_1_1Configuration.html',1,'editor']]],
-  ['connection_10',['Connection',['../structcore_1_1Connection.html',1,'core']]],
-  ['connectionexception_11',['ConnectionException',['../classcore_1_1ConnectionException.html',1,'core']]],
-  ['connectionoutcome_12',['ConnectionOutcome',['../structeditor_1_1ui_1_1ConnectionOutcome.html',1,'editor::ui']]],
-  ['contextmenu_13',['ContextMenu',['../classeditor_1_1ui_1_1ContextMenu.html',1,'editor::ui']]],
-  ['contextmenuinput_14',['ContextMenuInput',['../structeditor_1_1ui_1_1ContextMenuInput.html',1,'editor::ui']]],
-  ['contextmenuitem_15',['ContextMenuItem',['../structeditor_1_1ui_1_1ContextMenuItem.html',1,'editor::ui']]]
+  ['configurationexception_10',['ConfigurationException',['../classeditor_1_1ConfigurationException.html',1,'editor']]],
+  ['connection_11',['Connection',['../structcore_1_1Connection.html',1,'core']]],
+  ['connectionexception_12',['ConnectionException',['../classcore_1_1ConnectionException.html',1,'core']]],
+  ['connectionoutcome_13',['ConnectionOutcome',['../structeditor_1_1ui_1_1ConnectionOutcome.html',1,'editor::ui']]],
+  ['contextmenu_14',['ContextMenu',['../classeditor_1_1ui_1_1ContextMenu.html',1,'editor::ui']]],
+  ['contextmenuinput_15',['ContextMenuInput',['../structeditor_1_1ui_1_1ContextMenuInput.html',1,'editor::ui']]],
+  ['contextmenuitem_16',['ContextMenuItem',['../structeditor_1_1ui_1_1ContextMenuItem.html',1,'editor::ui']]]
 ];
