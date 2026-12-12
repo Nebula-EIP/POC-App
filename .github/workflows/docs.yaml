@@ -39,11 +39,11 @@ jobs:
         ${{
           github.event_name == 'pull_request'
             && github.event.pull_request.head.repo.full_name == github.repository
-            && format('/POC-App/previews/pr-{0}/', github.event.number)
+            && format('/Nebula-App/previews/pr-{0}/', github.event.number)
           || github.event_name == 'push'
             && github.ref == 'refs/heads/dev'
-            && '/POC-App/dev/'
-          || '/POC-App/'
+            && '/Nebula-App/dev/'
+          || '/Nebula-App/'
         }}
 
     steps:
@@ -111,7 +111,7 @@ jobs:
           header: docs-preview
           message: |
             🚀 **Docs Preview Available**
-            https://nebula-eip.github.io/POC-App/previews/pr-${{ github.event.number }}/
+            https://nebula-eip.github.io/Nebula-App/previews/pr-${{ github.event.number }}/
 
   deploy-dev:
     name: Deploy dev documentation

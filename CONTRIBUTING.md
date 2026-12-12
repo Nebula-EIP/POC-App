@@ -43,7 +43,7 @@ With 3 folders: getting started, guides & API references.
 > Use the pull request template when creating a new one, it will set the skeleton for the description + tasks you have to do.
 
 #### Review Requirements
-At least 2 reviewers must be selected, 4 if the base branch is `main`:
+At least 1 reviewer must be selected, 4 if the base branch is `main`:
 - The person in charge of this part of the project.
 - The Scrum Master which will check for potentially required continuous integration updates & tests to add/edit.
 
@@ -98,4 +98,4 @@ This will block the PR from being merged, remember to check back more often in o
 
 - Require pull requests before merging.
 - Require all status checks to pass.
-- Require at least two approval from team members, see [how to choose who](#review-requirements).
+- Require at least one approval from a team member, see [how to choose who](#review-requirements).

@@ -1,4 +1,4 @@
-# Nebula - POC-App
+# Nebula - Nebula-App
 
 Nebula is a visual programming environment that generates C++ code from a node graph. This repository is the proof-of-concept application validating the core engine: graph representation, real-time code generation, and file export.
 
@@ -33,8 +33,8 @@ This POC validates three things:
 ## Quick Start
 
 ```bash
-git clone https://github.com/Nebula-EIP/POC-App.git
-cd POC-App
+git clone https://github.com/Nebula-EIP/Nebula-App.git
+cd Nebula-App
 ```
 
 ### Module configuration
@@ -93,8 +93,8 @@ docs/             Docusaurus documentation site
 
 ## Documentation
 
-- Full docs: [nebula-eip.github.io/POC-App](https://nebula-eip.github.io/POC-App/)
-- Dev branch docs: [nebula-eip.github.io/POC-App/dev/](https://nebula-eip.github.io/POC-App/dev/)
+- Full docs: [nebula-eip.github.io/Nebula-App](https://nebula-eip.github.io/Nebula-App/)
+- Dev branch docs: [nebula-eip.github.io/Nebula-App/dev/](https://nebula-eip.github.io/Nebula-App/dev/)
 - API reference (Doxygen): available from the docs navbar
 - Developer setup guide: `docs/docs/dev/`
 

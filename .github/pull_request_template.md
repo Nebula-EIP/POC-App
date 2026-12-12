@@ -38,5 +38,5 @@
 ## Checklist
 - [ ] Source branch is based on `dev`
 - [ ] Linked to the correct Linear issues
-- [ ] Added at least 2 people as reviewers, 4 if you are merging into main
+- [ ] Added at least 1 person as reviewer, 4 if you are merging into main
 - [ ] No conflicts
